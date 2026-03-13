@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# uv
+.uv/
+
+# Environment
+.env
+.env.local
+.env.apifox
+.env.*
+!.env.example
+!.env.*.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# tests
+tests/
+test*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Custom
+data/
+
+# Copilot temp workspace
+.agent/
+.temp-scripts/# Ignore vector DB artifacts
+vecdb/
+
+# Persistent shelved-work directory (ignored but retained)
+.works/
